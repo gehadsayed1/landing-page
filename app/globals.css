@@ -1,0 +1,237 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ivory: #f8f6f1;
+  --color-sand: #e8dfd2;
+  --color-navy: #172b35;
+  --color-navy-deep: #10212a;
+  --color-olive: #7b8065;
+  --color-gold: #b79a6a;
+  /* Darker gold for small text on light backgrounds (AA contrast). */
+  --color-bronze: #7a6039;
+
+  --font-serif: var(--font-cormorant), Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-logo: var(--font-cormorant), Georgia, serif;
+
+  --ease-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root {
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --header-height: 5rem;
+}
+
+/* Arabic uses one family throughout; display sizes and leading are tuned per utility below. */
+:root:lang(ar) {
+  --font-serif: var(--font-plex-arabic), Tahoma, sans-serif;
+  --font-sans: var(--font-plex-arabic), Tahoma, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: var(--header-height);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-ivory font-sans text-navy antialiased;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  /* Arabic glyphs read smaller at the same size; scaling the root keeps every rem-based size in proportion. */
+  html:lang(ar) {
+    font-size: 106.25%;
+  }
+
+  :lang(ar) body {
+    font-weight: 400;
+    line-height: 1.9;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--color-sand);
+    color: var(--color-navy);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+/* Index numerals (01, 02…) read better as lining figures than Cormorant's default old-style. */
+@layer utilities {
+  .font-logo {
+    font-variant-numeric: lining-nums;
+  }
+}
+
+@utility container-page {
+  width: min(100% - 2 * var(--gutter), 82rem);
+  margin-inline: auto;
+}
+
+@utility text-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  line-height: 1.5;
+  text-transform: uppercase;
+
+  &:lang(ar) {
+    font-size: 0.875rem;
+    letter-spacing: 0;
+  }
+}
+
+@utility eyebrow {
+  @apply text-label;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.875rem;
+
+  &::before {
+    content: '';
+    inline-size: 2rem;
+    block-size: 1px;
+    background: currentColor;
+  }
+}
+
+@utility text-display-hero {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 7vw, 6.25rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.015em;
+
+  &:lang(ar) {
+    font-size: clamp(2.5rem, 5.4vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: 0;
+  }
+}
+
+@utility text-display-section {
+  font-family: var(--font-serif);
+  font-size: clamp(2.25rem, 4.6vw, 4rem);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+
+  &:lang(ar) {
+    font-size: clamp(1.875rem, 3.4vw, 2.875rem);
+    font-weight: 500;
+    line-height: 1.45;
+    letter-spacing: 0;
+  }
+}
+
+@utility text-display-card {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.15;
+
+  &:lang(ar) {
+    font-size: clamp(1.375rem, 1.9vw, 1.625rem);
+    font-weight: 500;
+    line-height: 1.55;
+  }
+}
+
+/* Entrance reveal driven by scroll position; no JavaScript, and unsupported browsers simply show content. */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+}
+
+@keyframes hero-settle {
+  from {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(1.25rem);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+  }
+
+  .hero-image {
+    animation: hero-settle 2.4s var(--ease-soft) both;
+  }
+
+  .hero-content > * {
+    animation: fade-up 1s var(--ease-soft) both;
+  }
+
+  .hero-content > :nth-child(2) {
+    animation-delay: 120ms;
+  }
+
+  .hero-content > :nth-child(3) {
+    animation-delay: 240ms;
+  }
+
+  .hero-content > :nth-child(4) {
+    animation-delay: 360ms;
+  }
+}
+
+/* Experiences: panels share one row; the hovered or focused panel widens and reveals its details.
+   Limited to wide screens with a real pointer — elsewhere panels stack and details stay visible. */
+@media (min-width: 64rem) and (hover: hover) {
+  .experience-panels > li {
+    flex: 1 1 0;
+    transition: flex-grow 0.7s var(--ease-soft);
+  }
+
+  .experience-panel__details {
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition:
+      grid-template-rows 0.6s var(--ease-soft),
+      opacity 0.3s ease;
+  }
+
+  .experience-panels > li:is(:hover, :focus-within),
+  .experience-panels:not(:hover, :focus-within) > li:first-child {
+    flex-grow: 2.4;
+  }
+
+  .experience-panels > li:is(:hover, :focus-within) .experience-panel__details,
+  .experience-panels:not(:hover, :focus-within) > li:first-child .experience-panel__details {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    transition-delay: 0.15s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-panels > li,
+  .experience-panel__details {
+    transition: none;
+  }
+}

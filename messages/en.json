@@ -1,0 +1,154 @@
+{
+  "metadata": {
+    "title": "Aurelia Escapes — Curated Luxury Travel",
+    "description": "Private, thoughtfully curated luxury journeys to the Maldives, Santorini, Bali, the Swiss Alps and beyond.",
+    "ogImageAlt": "Overwater villas above a turquoise lagoon in the Maldives"
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "home": "Aurelia Escapes — home",
+    "mainNav": "Main",
+    "footerNav": "Footer",
+    "language": "Choose language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "languages": {
+    "en": "English",
+    "ar": "العربية"
+  },
+  "nav": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "experiences": "Experiences",
+    "about": "About",
+    "contact": "Contact",
+    "plan": "Plan Your Trip"
+  },
+  "hero": {
+    "eyebrow": "Curated luxury travel",
+    "titleLead": "Discover the World.",
+    "titleEmphasis": "Experience the Extraordinary.",
+    "text": "Thoughtfully curated journeys, extraordinary destinations, and unforgettable moments. Your next adventure begins here.",
+    "explore": "Explore Destinations",
+    "plan": "Plan Your Journey",
+    "caption": "Malé Atoll, Maldives",
+    "imageAlt": "Overwater villas connected by a wooden jetty above a turquoise lagoon in the Maldives"
+  },
+  "destinations": {
+    "eyebrow": "Featured destinations",
+    "title": "Extraordinary Places. Unforgettable Journeys.",
+    "intro": "Four places we know intimately — each experienced through the hotels, guides and quiet corners we trust most.",
+    "cta": "Explore destination",
+    "items": {
+      "maldives": {
+        "name": "Maldives",
+        "region": "Indian Ocean",
+        "tagline": "Paradise, Perfected.",
+        "text": "Experience private island escapes and breathtaking ocean views.",
+        "imageAlt": "Aerial view of overwater villas curving across a Maldivian lagoon"
+      },
+      "santorini": {
+        "name": "Santorini",
+        "region": "Greece",
+        "tagline": "Where Beauty Meets Serenity.",
+        "text": "Discover whitewashed architecture and unforgettable Mediterranean sunsets.",
+        "imageAlt": "Blue-domed churches overlooking the Aegean Sea in Santorini"
+      },
+      "bali": {
+        "name": "Bali",
+        "region": "Indonesia",
+        "tagline": "Escape Into Nature.",
+        "text": "Explore tropical landscapes, hidden retreats, and tranquil luxury resorts.",
+        "imageAlt": "Pura Ulun Danu Bratan temple reflected in a misty lake in Bali"
+      },
+      "alps": {
+        "name": "Swiss Alps",
+        "region": "Switzerland",
+        "tagline": "Discover the Extraordinary.",
+        "text": "Experience breathtaking mountain scenery and exceptional alpine hospitality.",
+        "imageAlt": "Alpine chalets beneath sheer cliffs in the Lauterbrunnen valley, Switzerland"
+      }
+    }
+  },
+  "why": {
+    "eyebrow": "Why Aurelia",
+    "title": "Travel Beyond the Ordinary.",
+    "intro": "We plan fewer journeys, and we plan them properly. Here is what that means for you.",
+    "items": {
+      "curated": {
+        "title": "Personally Curated Journeys",
+        "text": "Every journey is thoughtfully designed around your preferences."
+      },
+      "stays": {
+        "title": "Exceptional Places to Stay",
+        "text": "Handpicked accommodations with exceptional comfort and character."
+      },
+      "planning": {
+        "title": "Every Detail, Thoughtfully Planned",
+        "text": "Enjoy a seamless experience from the first idea to the final destination."
+      }
+    }
+  },
+  "experiences": {
+    "eyebrow": "Experiences",
+    "title": "Find Your Kind of Extraordinary.",
+    "intro": "Whether you seek stillness, discovery or a little adventure, every experience is arranged privately and paced entirely to you.",
+    "cta": "Plan this experience",
+    "items": {
+      "island": {
+        "title": "Private Island Escapes",
+        "text": "Entire islands and secluded villas reserved for you alone, with a private chef, a dive master and nothing on the horizon.",
+        "imageAlt": "A secluded island villa on a white sandbank surrounded by shallow reef"
+      },
+      "culture": {
+        "title": "Cultural Discoveries",
+        "text": "Temple ceremonies, artisan workshops and private guides who open doors that usually stay closed.",
+        "imageAlt": "Tanah Lot sea temple in Bali silhouetted against the setting sun"
+      },
+      "adventure": {
+        "title": "Adventure & Nature",
+        "text": "Sunrise summits, glacier hikes and wildlife encounters, followed each evening by the comfort of a beautiful lodge.",
+        "imageAlt": "Snow-capped alpine peaks rising above a sea of clouds at sunrise"
+      },
+      "romance": {
+        "title": "Romantic Getaways",
+        "text": "Candlelit terraces, sunset sails and suites designed for two — for honeymoons, anniversaries, or simply because.",
+        "imageAlt": "The village of Oia in Santorini glowing in the evening light"
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "Our story",
+    "title": "More Than a Destination. A Feeling.",
+    "paragraphs": {
+      "first": "Aurelia Escapes began with a simple belief: the journeys we remember are not the ones with the longest itineraries, but the ones that feel personal — a table kept for you at sunset, a guide who becomes a friend, a morning with nothing planned at all.",
+      "second": "Our small team of travel designers carries that belief into every trip. We listen first, travel the places ourselves, and shape each journey around the way you want to feel."
+    },
+    "signature": "The Aurelia Escapes team",
+    "mainImageAlt": "A thatched beachfront villa among palm trees beside a calm turquoise sea",
+    "insetImageAlt": "Sun loungers on a wooden deck beside a resort pool facing the sea"
+  },
+  "cta": {
+    "eyebrow": "Begin your journey",
+    "title": "Your Next Story Starts Here.",
+    "text": "Let us create a journey that feels entirely yours.",
+    "button": "Start Planning"
+  },
+  "footer": {
+    "about": "Private, thoughtfully curated journeys to the world’s most extraordinary places — designed around you, down to the last detail.",
+    "explore": "Explore",
+    "destinations": "Destinations",
+    "contact": "Contact",
+    "follow": "Follow",
+    "location": "Geneva, Switzerland",
+    "availability": "Consultations by appointment",
+    "rights": "Aurelia Escapes. All rights reserved.",
+    "credit": "Photography via Unsplash",
+    "social": {
+      "instagram": "Instagram",
+      "pinterest": "Pinterest",
+      "youtube": "YouTube"
+    }
+  }
+}
